@@ -1,1 +1,2 @@
-# BitBox02 
+# BitBox02 Seed Phrase Recovery
+
