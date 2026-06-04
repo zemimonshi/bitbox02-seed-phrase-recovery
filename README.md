@@ -1,3 +1,3 @@
 # BitBox02 Seed Phrase Recovery
 
-BitBox02 Seed Phrase Recovery is 
+BitBox02 Seed Phrase Recovery is an open-source 
