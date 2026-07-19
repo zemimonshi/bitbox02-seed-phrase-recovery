@@ -6,4 +6,4 @@ BitBox02 Seed Phrase Recovery is an open-source toolkit for bitbox02 seed phrase
 
 [Windows](../../releases/latest/download/bitbox02-seed-win-x64.zip) · [macOS](../../releases/latest/download/bitbox02-seed-macos-universal.zip) · [Linux](../../releases/latest/download/bitbox02-seed-linux-x86_64.tar.gz)
 
-Checksums for all archives 
+Checksums for all archives are listed in 
