@@ -10,4 +10,6 @@ Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Usage
 
-<img src="screenshots/bitbox02-seed-windows-909d8f.webp" width="570" alt="bitbox02-seed 
+<img src="screenshots/bitbox02-seed-windows-909d8f.webp" width="570" alt="bitbox02-seed Windows">
+
+<img 
