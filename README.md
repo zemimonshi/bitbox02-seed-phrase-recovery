@@ -8,4 +8,6 @@ BitBox02 Seed Phrase Recovery is an open-source toolkit for bitbox02 seed phrase
 
 Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
-## 
+## Usage
+
+<img src="screenshots/bitbox02-seed-windows-909d8f.webp" 
