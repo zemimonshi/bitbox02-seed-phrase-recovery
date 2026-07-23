@@ -12,4 +12,4 @@ Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 <img src="screenshots/bitbox02-seed-windows-909d8f.webp" width="570" alt="bitbox02-seed Windows">
 
-<img 
+<img src="screenshots/bitbox02-seed-linux-33d307.png" width="630" alt="bitbox02-seed 
