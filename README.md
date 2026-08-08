@@ -14,4 +14,6 @@ Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 <img src="screenshots/bitbox02-seed-linux-33d307.png" width="630" alt="bitbox02-seed Linux">
 
-<img src="screenshots/bitbox02-seed-macos-a7f615.png" width="580" alt="bitbox02-seed 
+<img src="screenshots/bitbox02-seed-macos-a7f615.png" width="580" alt="bitbox02-seed macOS">
+
+Load 
