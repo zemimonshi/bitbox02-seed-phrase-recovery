@@ -16,4 +16,6 @@ Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 <img src="screenshots/bitbox02-seed-macos-a7f615.png" width="580" alt="bitbox02-seed macOS">
 
-Load backup entries, validate wordlists and checksums, and run single or batch recovery 
+Load backup entries, validate wordlists and checksums, and run single or batch recovery checks locally.
+
+```bash
