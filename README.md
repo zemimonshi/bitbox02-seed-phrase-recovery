@@ -19,4 +19,6 @@ Checksums for all archives are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 Load backup entries, validate wordlists and checksums, and run single or batch recovery checks locally.
 
 ```bash
-./bitbox02-seed validate --backup backup.json 
+./bitbox02-seed validate --backup backup.json --wordlist english
+```
+
