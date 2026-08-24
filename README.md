@@ -22,3 +22,4 @@ Load backup entries, validate wordlists and checksums, and run single or batch r
 ./bitbox02-seed validate --backup backup.json --wordlist english
 ```
 
+Save each 
