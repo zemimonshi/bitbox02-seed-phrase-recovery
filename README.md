@@ -24,3 +24,6 @@ Load backup entries, validate wordlists and checksums, and run single or batch r
 
 Save each report for later comparison and audit review. Review generated artifacts on a separate offline device before using them elsewhere.
 
+## Output
+
+Results 
