@@ -26,4 +26,4 @@ Save each report for later comparison and audit review. Review generated artifac
 
 ## Output
 
-Results show seed 
+Results show seed validation status, candidate 
