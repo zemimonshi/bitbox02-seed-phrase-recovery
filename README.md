@@ -26,4 +26,4 @@ Save each report for later comparison and audit review. Review generated artifac
 
 ## Output
 
-Results show seed validation status, candidate matches, and 
+Results show seed validation status, candidate matches, and per-backup diagnostics 
