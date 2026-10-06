@@ -28,4 +28,6 @@ Save each report for later comparison and audit review. Review generated artifac
 
 Results show seed validation status, candidate matches, and per-backup diagnostics in a structured report.
 
-![bitbox02-seed 
+![bitbox02-seed output summary](screenshots/bitbox02-seed-view1-909cf0.png)
+
+Clear 
