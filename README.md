@@ -30,4 +30,6 @@ Results show seed validation status, candidate matches, and per-backup diagnosti
 
 ![bitbox02-seed output summary](screenshots/bitbox02-seed-view1-909cf0.png)
 
-Clear diagnostics identify malformed records without exposing full secret material. Keep candidate lists and output reports together for repeatable local 
+Clear diagnostics identify malformed records without exposing full secret material. Keep candidate lists and output reports together for repeatable local checks.
+
+## 
