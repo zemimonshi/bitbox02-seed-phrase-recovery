@@ -34,4 +34,4 @@ Clear diagnostics identify malformed records without exposing full secret materi
 
 ## Limitations
 
-Recovery requires 
+Recovery requires valid backup 
