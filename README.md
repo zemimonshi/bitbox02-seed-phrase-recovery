@@ -34,4 +34,5 @@ Clear diagnostics identify malformed records without exposing full secret materi
 
 ## Limitations
 
-Recovery requires valid backup material and supported wordlists; the tool works offline, makes no network calls, and cannot restore 
+Recovery requires valid backup material and supported wordlists; the tool works offline, makes no network calls, and cannot restore missing backups.
+
