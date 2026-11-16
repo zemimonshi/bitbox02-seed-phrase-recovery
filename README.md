@@ -36,3 +36,4 @@ Clear diagnostics identify malformed records without exposing full secret materi
 
 Recovery requires valid backup material and supported wordlists; the tool works offline, makes no network calls, and cannot restore missing backups.
 
+Stable field 
