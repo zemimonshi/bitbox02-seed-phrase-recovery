@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bitbox02-seed-phrase-recovery"
+version = "1.0.0"
+description = "Offline recovery, BIP39 format validation and batch scanning of BitBox02 wallet backups."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["bitbox02", "seed phrase", "bip39", "recovery"]
+dependencies = []
+
+[project.scripts]
+bitbox02-seed = "app.main:main"
+bitbox02-seed-phrase = "app.main:main"
+
+[tool.setuptools]
+packages = ["app"]
